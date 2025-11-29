@@ -1,0 +1,52 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e5]:
+        - generic [ref=e6]:
+          - link "Anbab" [ref=e7] [cursor=pointer]:
+            - /url: /
+            - heading "Anbab" [level=1] [ref=e8]
+          - paragraph [ref=e9]: Nghiên cứu kiến thức
+        - button "Switch to dark mode" [active] [ref=e10]:
+          - generic [ref=e11]: 🌙
+      - generic [ref=e12]:
+        - generic [ref=e13]:
+          - heading "Categories" [level=2] [ref=e14]
+          - link "View all →" [ref=e15] [cursor=pointer]:
+            - /url: /categories
+        - generic [ref=e16]:
+          - link "Tài chính" [ref=e17] [cursor=pointer]:
+            - /url: /categories/tai-chinh
+          - link "Technology" [ref=e18] [cursor=pointer]:
+            - /url: /categories/technology
+          - link "Tutorial" [ref=e19] [cursor=pointer]:
+            - /url: /categories/tutorial
+      - list [ref=e21]:
+        - listitem [ref=e22]:
+          - link "Welcome to My Blog" [ref=e23] [cursor=pointer]:
+            - /url: /posts/welcome-to-my-blog
+          - paragraph [ref=e24]: Nov 23, 2025
+          - paragraph [ref=e25]: This is my first blog post. Welcome to my new blog powered by Notion and Next.js!
+          - generic [ref=e26]:
+            - generic [ref=e27]: "#Welcome"
+            - generic [ref=e28]: "#Getting Started"
+        - listitem [ref=e29]:
+          - link "Quản lý rủi ro" [ref=e30] [cursor=pointer]:
+            - /url: /posts/quan-ly-rui-ro
+          - paragraph [ref=e31]: Quản lý rủi ro (Risk Management) là một quy trình có hệ thống nhằm xác định, đánh giá, kiểm soát và giảm thiểu các rủi ro có thể ảnh hưởng tiêu cực đến mục tiêu và hoạt động của một tổ chức, cá nhân hoặc dự án.
+        - listitem [ref=e32]:
+          - link "Mẫu Bảng Đánh Giá Quản Lý Rủi Ro cho một Dự Án Ứng Dụng (App)" [ref=e33] [cursor=pointer]:
+            - /url: /posts/mau-bang-danh-gia-quan-ly-rui-ro-cho-mot-du-an-ung-dung-app
+      - generic [ref=e35]:
+        - paragraph [ref=e36]: © 2025 Anbab. All rights reserved.
+        - paragraph [ref=e37]:
+          - text: "Contact:"
+          - link "thangtran29@gmail.com" [ref=e38] [cursor=pointer]:
+            - /url: mailto:thangtran29@gmail.com
+  - button "Open Next.js Dev Tools" [ref=e44] [cursor=pointer]:
+    - img [ref=e45]
+  - alert [ref=e48]
+```
